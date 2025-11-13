@@ -1,19 +1,19 @@
 <html>
    <head>
-      <title>Sēņotājas</title>
-      <meta charset="UTF-8">
-      <link rel="stylesheet" href="styles.css">
-      <link rel="preconnect" href="https://fonts.googleapis.com"/>
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-      <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet"/>
-      <script type="text/javascript" src="chartjs/dist/chart.umd.min.js"></script>
-      <script type="text/javascript" src="main.js" defer></script>
+      <title>Sēņotājas</title> <!-- Lapas nosaukums -->
+      <meta charset="UTF-8"> <!-- Nodrošina pareizu latviešu burtu atainojumu -->
+      <link rel="stylesheet" href="styles.css"> <!-- Saite uz CSS failu -->
+      <link rel="preconnect" href="https://fonts.googleapis.com"/> <!-- Iepriekšēja savienošana ar Google Fonts -->
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/> <!--Nodrošina ātrāku fontu ielādi-->
+      <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet"/> <!-- Roboto Serif fonts -->
+      <script type="text/javascript" src="chartjs/dist/chart.umd.min.js"></script> <!-- Ielādē Chart.js bibliotēku -->
+      <script type="text/javascript" src="main.js" defer></script> <!-- Ielādē galveno JS failu pēc HTML ielādes -->
    </head>
    <body>
-      <h1>Sēņotājas</h1>
-      <h2>Datu struktūra</h2>
-      <div id="details" style="display: grid; grid-template-columns: auto auto auto auto;"></div>
-      <p class="roboto-serif-uniqui7er"></p>
+      <h1>Sēņotājas</h1> <!-- Galvenais virsraksts -->
+      <h2>Datu struktūra</h2> <!-- Sadaļas virsraksts -->
+      <div id="details" style="display: grid; grid-template-columns: auto auto auto auto;"></div> <!-- Datu režģis (JS) -->
+      <p class="roboto-serif-uniqui7er"></p> <!-- Tekstam piemēro fontu -->
       <div>
          <h2>Bērzlape</h2>
          <p>
@@ -24,11 +24,11 @@
             un vieglā indīguma novēršanai. Tikai pavisam nedaudzu sugu bēzlapes ir tik sīvas,
             ka paliek neēdamas pat pamatīgi novārītas.
          </p>
-         <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwoOpSuvoFPGyIbuhjXQHRCdhUibc3eBwwSYkijlARmnv-9_rIarkFMvSccOL_AKwDzlPrHNGjQBAtkvqsG9DYz4GJkWV_VdZDAt8tG6v"/>
-         <button type="button">Padziļināts apraksts</button>
-         <div style="margin:auto;width: 50%;border-top: unset">
-            <h4>Latvijas meža zeme pa zemes kategorijām (tūkst. ha)  1994 - 2025 </h4>
-            <canvas id="Chart1"></canvas>
+         <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwoOpSuvoFPGyIbuhjXQHRCdhUibc3eBwwSYkijlARmnv-9_rIarkFMvSccOL_AKwDzlPrHNGjQBAtkvqsG9DYz4GJkWV_VdZDAt8tG6v"/> <!-- Bērzlapes attēls -->
+         <button type="button">Padziļināts apraksts</button> <!-- Poga detalizētam aprakstam -->
+         <div style="margin:auto;width: 50%;border-top: unset"> <!-- Diagrammas un apraksta kaste -->
+            <h4>Latvijas meža zeme pa zemes kategorijām (tūkst. ha)  1994 - 2025 </h4> <!-- Diagrammas virsraksts -->
+            <canvas id="Chart1"></canvas> <!-- Diagrammas kanva (Chart.js) -->
             <p>No 1994. līdz 2025. gadam meža platības Latvijā ir palielinājušās no aptuveni 3 100 līdz vairāk nekā 3 600 tūkstošiem hektāru. Šī ilgtermiņa izaugsme liecina par stabilu mežu atjaunošanos un apsaimniekošanu, kas vienlaikus rada labvēlīgus apstākļus sēņu ekosistēmu attīstībai. Pieaugot meža platībai, palielinās arī sēņu augšanas teritorijas un bioloģiskā daudzveidība, kas stiprina Latvijas sēņošanas tradīcijas un veicina sēņu pieejamību gan vietējiem iedzīvotājiem, gan komerciālajai vākšanai.</p>
          </div>
       </div>
@@ -46,11 +46,11 @@
             sastopamas 2 sugas. Sakņu piepju sugu izraisītie zaudējumi Eiropas Savienības
             valstīs ik gadu sasniedz aptuveni 500 miljonus eiro
          </p>
-         <img src="https://cdn.santa.lv/media/2018/12/0/large/6f492a0e66c6.jpg"/>
-         <button type="button">Padziļināts apraksts</button>
-         <div style="margin:auto;width: 50%;border-top: unset">
-            <h4>Vidējais sēņu skaits Eiropas valstīs</h4>
-            <canvas id="Chart3"></canvas>
+         <img src="https://cdn.santa.lv/media/2018/12/0/large/6f492a0e66c6.jpg"/> <!-- Piepes attēls -->
+         <button type="button">Padziļināts apraksts</button> <!-- Poga detalizētam aprakstam -->
+         <div style="margin:auto;width: 50%;border-top: unset"> <!-- Diagrammas un apraksta kaste -->
+            <h4>Vidējais sēņu skaits Eiropas valstīs</h4> <!-- Diagrammas virsraksts -->
+            <canvas id="Chart3"></canvas> <!-- Diagrammas kanva (Chart.js) -->
             <p>Vislielākais sēņu daudzums ir Francijā, Spānijā un Vācijā, kur sēņošana varētu būt īpaši ražīga. Latvijā sēņu skaits ir mazāks nekā lielajās Eiropas valstīs, tomēr, ņemot vērā plašos mežus un piemērotos klimatiskos apstākļus, sēņošana joprojām ir populāra un ienesīga nodarbe.</p>
          </div>
       </div>
@@ -66,14 +66,14 @@
             apaļas līdz eliptiskām, to birumraksts baltā krāsā.[2][5] Ģints tipiskā suga ir
             sarkanā mušmire
          </p>
-         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB5LwYU3EO72djnnNlhqWobuRlMDQWV9igjA&s"/>
-         <button type="button">Padziļināts apraksts</button>
-         <div style="margin:auto;width:600px;border-top: unset">
-            <h4>Piemērs 3</h4>
-            <canvas id="Chart2"></canvas>
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB5LwYU3EO72djnnNlhqWobuRlMDQWV9igjA&s"/> <!-- Mušmires attēls -->
+         <button type="button">Padziļināts apraksts</button> <!-- Poga detalizētam aprakstam -->
+         <div style="margin:auto;width:600px;border-top: unset"> <!-- Diagrammas un apraksta kaste -->
+            <h4>Sēņu radioaktivitāte</h4> <!-- Diagrammas virsraksts -->
+            <canvas id="Chart2"></canvas> <!-- Diagrammas kanva (Chart.js) -->
             <p>2017.gada 21. novembrī veikto sēņu radioaktivitātes mērījumu rezultāti liecina, ka paraugos galvenokārt tika konstatēta tikai fona aktivitāte. Diagrammā redzams, ka gandrīz visa mērījumu daļa attiecas uz “Messzeit”, bet neliels daudzums saistīts ar Americium-241 (Am-241). Tas norāda, ka sēnēs tajā laikā nebija būtiska radioaktīvo vielu piesārņojuma, tāpēc tās ir drošas un veselīgas lietošanai uzturā.</p>
          </div>
       </div>
-      <a href="about.html"><button type="button">Par mums</button></a>
+      <a href="about.html"><button type="button">Par mums</button></a> <!-- Poga uz sadaļu "Par mums" -->
    </body>
 </html>

@@ -1,95 +1,95 @@
 h1 {
-	text-align: center;
-	text-shadow: 2px 2px 5px rgba(255, 38, 110, 0.558);
-	letter-spacing: 25px;
-	color: #ff6f91;
-	font-size: 42px;
-	margin-bottom: 50px;
-	background-color: #ffc9d6;
-	padding: 25px
+	text-align: center; /* Centrē virsrakstu */
+	text-shadow: 2px 2px 5px rgba(255, 38, 110, 0.558); /* Pievieno ēnu tekstam */
+	letter-spacing: 25px; /* Burtu atstarpe */
+	color: #ff6f91; /* Teksta krāsa */
+	font-size: 42px; /* Fonta izmērs */
+	margin-bottom: 50px; /* Apakšējā atstarpe */
+	background-color: #ffc9d6; /* Fona krāsa */
+	padding: 25px /* Iekšējā atstarpe */
 }
 
 h2 {
-	color: #ff3562;
-	text-shadow: 2px 2px 5px rgba(255, 38, 110, 0.558);
-	font-size: 35px;
-	margin-top: 40px;
-	margin-bottom: 15px;
-	text-transform: uppercase;
-	letter-spacing: 1.5px;
-	text-align: center;
-	background-color: #ffebf0;
-	padding: 25px
+	color: #ff3562; /* Teksta krāsa */
+	text-shadow: 2px 2px 5px rgba(255, 38, 110, 0.558); /* Teksta ēna */
+	font-size: 35px; /* Fonta izmērs */
+	margin-top: 40px; /* Augšējā atstarpe */
+	margin-bottom: 15px; /* Apakšējā atstarpe */
+	text-transform: uppercase; /* Lielie burti */
+	letter-spacing: 1.5px; /* Burtu atstarpe */
+	text-align: center; /* Centrē virsrakstu */
+	background-color: #ffebf0; /* Fona krāsa */
+	padding: 25px /* Iekšējā atstarpe */
 }
 
 p {
-	font-size: 17px;
-	color: #444;
-	max-width: 950px;
-	margin: 0 auto 20px;
-	text-align: justify;
-	line-height: 1.3;
+	font-size: 17px; /* Fonta izmērs */
+	color: #444; /* Teksta krāsa */
+	max-width: 950px; /* Maksimālais platums */
+	margin: 0 auto 20px; /* Centrēts ar apakšējo atstarpi */
+	text-align: justify; /* Taisno tekstu abās pusēs */
+	line-height: 1.3; /* Rindu augstums */
 
 }
-
+/* Šie stili tiek piemēroti visiem <img elementiem HTML lapā. */
 img {
-	max-width: 100%;
-	height: 300px;
-	border-radius: 15px;
-	margin-bottom: 40px;
-	display: block;
-	margin: auto
+	max-width: 100%; /* Maksimālais platums */
+	height: 300px; /* Fiksēts augstums */
+	border-radius: 15px; /* Noapaļoti stūri */
+	margin-bottom: 40px; /* Atstarpe apakšā */
+	display: block; /* Rāda kā bloka elementu */
+	margin: auto; /* Centrē attēlu */
 }
 
 a {
-	display: inline-block;
-	margin-top: 40px;
-	font-size: 18px;
-	font-weight: 600;
-	color: #ff3562;
+	display: inline-block; /* Padara saiti par bloka elementu rindā */
+	margin-top: 40px; /* Augšējā atstarpe */
+	font-size: 18px; /* Fonta izmērs */
+	font-weight: 600; /* Treknraksts */
+	color: #ff3562; /* Teksta krāsa */
 }
-
+/* Šie stili tiek piemēroti visām pogām HTML lapā. */
 button {
 
-	background: linear-gradient(45deg, #ff6f91, #ff9472);
-	border: none;
-	color: white;
-	padding: 12px 25px;
-	border-radius: 30px;
-	font-size: 16px;
-	font-weight: 700;
-	margin-bottom: 20px;
-	margin: auto;
-	display: block;
-	margin-top: 15px;
+	background: linear-gradient(45deg, #ff6f91, #ff9472); /* Fons ar pāreju */
+	border: none; /* Bez apmales */
+	color: white; /* Teksta krāsa */
+	padding: 12px 25px; /* Iekšējās atstarpes */
+	border-radius: 30px; /* Noapaļoti stūri */
+	font-size: 16px; /* Fonta izmērs */
+	font-weight: 700; /* Treknraksts */
+	margin-bottom: 20px; /* Apakšējā atstarpe */
+	margin: auto; /* Centrē attēlu */
+	display: block; /* Rāda kā bloka elementu */
+	margin-top: 15px; /* Augšējā atstarpe */
 }
-
+/* Punkts nozīmē, ka tas ir klases selektors */
 .roboto-serif-uniquifier {
-	font-family: "Roboto Serif", serif;
-	font-optical-sizing: auto;
-	font-weight: initial;
-	font-style: normal;
+	font-family: "Roboto Serif", serif; /* Lieto Roboto Serif fontu */
+	font-optical-sizing: auto; /* Automātisks optiskais izmērs */
+	font-weight: initial; /* Noklusētais fonta svars */
+	font-style: normal; /* Norāda, ka fonts nav kursīvs (slīprakstā) */
 	font-variation-settings:
-		"wdth" 100,
-		"GRAD" 0;
+		"wdth" 100,/* Fonta platums */
+		"GRAD" 0; /*Fonta gradienta intensitāte*/
 }
-
+/* Šie stili tiek piemēroti visiem <div> elementiem HTML lapā. */
 div {
-	border-top: 1px solid;
-	margin-bottom: 40px;
+	border-top: 1px solid; /* Augšējā robežlīnija */
+	margin-bottom: 40px; /* Apakšējā atstarpe */
 
 }
 
 h3 {
-	color: #000000;
-	background: linear-gradient(45deg, #e9b8ff, #b0a9ff);
-	font-size: 25px;
-	text-align: center;
-	border-radius: 15px;
+	color: #000000; /* Teksta krāsa */
+	background: linear-gradient(45deg, #e9b8ff, #b0a9ff); /* Fons ar pāreju */
+	font-size: 25px; /* Fonta izmērs */
+	text-align: center; /* Centrē tekstu */
+	border-radius: 15px; /* Noapaļotas malas */
 }
 
 ul {
-	list-style-type: none;
-	padding: 0;
-	text-align: center;
+	list-style-type: none; /* Noņem saraksta punktiņus */
+	padding: 0; /* Noņem iekšējo teksta atstarpi */
+	text-align: center; /* Centrē tekstu */
 }
